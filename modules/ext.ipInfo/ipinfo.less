@@ -75,8 +75,11 @@
 		position: absolute;
 		// Using transform here to vertically center the tooltip
 		// results in a loss of the stacking context; instead hardcode
-		// the offset based on half the height (32px / 2)
-		top: ~'calc( 50% - 16px )';
+		// the offset based on half the height (32px / 2).
+		// Center it on the last line of the label rather than on the whole
+		// label, so that it stays next to the text when the label wraps.
+		// 0.6em is half of the 1.2 line-height set on .ext-ipinfo-widget.
+		bottom: ~'calc( 0.6em - 16px )';
 		font-weight: normal;
 
 		.oo-ui-buttonElement-button {
