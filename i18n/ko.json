@@ -85,7 +85,7 @@
 	"ipinfo-value-recent-edits": "({{PLURAL:$1|지난 24시간 동안 $1회}})",
 	"ipinfo-property-no-data": "사용할 수 없음",
 	"ipinfo-property-no-access": "접근 권한 없음",
-	"ipinfo-widget-error-default": "IP 정보를 검색하지 못했습니다.",
+	"ipinfo-widget-error-default": "IP 정보를 가져오지 못했습니다.",
 	"ipinfo-widget-error-no-data": "$1에서 이 IP에 대한 데이터가 없습니다.",
 	"ipinfo-widget-error-wrong-ip": "지정된 IP 주소는 로그 또는 판과 일치하지 않습니다.",
 	"ipinfo-widget-error-ip-no-edits": "이 주소의 IP 정보는 편집이 없기 때문에 가져올 수 없습니다.",
