@@ -279,6 +279,44 @@ class SpecialIPInfoTest extends SpecialPageTestBase {
 		];
 	}
 
+	public function testShouldPlaceEachLocationInsideTheNextWithItsOwnMessage(): void {
+		// This IP has a city, two regions and a country in the mock GeoIP2 City database
+		// stored under fixtures/.
+		$req = new FauxRequest();
+		$req->setIP( '2.125.160.216' );
+		RequestContext::getMain()->setRequest( $req );
+		$tempUser = $this->getServiceContainer()
+			->getTempUserCreator()
+			->create( null, $req )
+			->getUser();
+		$this->editPage( $this->getNonexistingTestPage(), 'test', '', NS_MAIN, $tempUser );
+
+		$performer = $this->getMutableTestUser( [ 'ipinfo-viewer' ] )->getAuthority();
+		$this->getServiceContainer()
+			->getUserOptionsManager()
+			->setOption( $performer->getUser(), PreferencesHandler::IPINFO_USE_AGREEMENT, '1' );
+
+		[ $html ] = $this->executeSpecialPage(
+			$tempUser->getName(),
+			new FauxRequest(),
+			'qqx',
+			$performer
+		);
+
+		$nodes = DOMCompat::querySelectorAll(
+			DOMUtils::parseHTML( $html ),
+			'.ext-ipinfo-special-ipinfo__table > tbody > tr > td:nth-of-type(2)'
+		);
+		$this->assertCount( 1, $nodes );
+		// Not comma-separator, which some languages translate as "and" (T411849)
+		$this->assertSame(
+			'(ipinfo-property-value-location-nested: ' .
+				'(ipinfo-property-value-location-nested: ' .
+				'(ipinfo-property-value-location-nested: Boxford, West Berkshire), England), United Kingdom)',
+			$nodes[0]->textContent
+		);
+	}
+
 	/**
 	 * Convenience function to retrieve the ASN stored in the table.
 	 * @param Document $doc The DOM document to retrieve data from.

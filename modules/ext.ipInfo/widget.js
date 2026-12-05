@@ -136,9 +136,17 @@ ipInfoWidget.prototype.getLocation = function ( location, country ) {
 	if ( location === undefined && country === undefined ) {
 		return undefined;
 	}
-	const locationData = ( location || [] )
-		.map( ( item ) => item.label ).concat( country || [] ).join( mw.msg( 'comma-separator' ) );
-	return locationData.length ? locationData : null;
+	// The places go from the smallest to the largest (city, regions, country).
+	// Each one is placed inside the next with a message, so that languages
+	// can choose the separator and the order (T411849).
+	const places = ( location || [] ).map( ( item ) => item.label ).concat( country || [] );
+	if ( !places.length ) {
+		return null;
+	}
+	return places.reduce(
+		// * ipinfo-property-value-location-nested
+		( inner, outer ) => mw.msg( 'ipinfo-property-value-location-nested', inner, outer )
+	);
 };
 
 /**

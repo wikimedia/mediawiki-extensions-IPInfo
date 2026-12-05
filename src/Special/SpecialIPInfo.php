@@ -343,6 +343,26 @@ class SpecialIPInfo extends FormSpecialPage {
 	}
 
 	/**
+	 * Join the names of the places of a location, such as city, region and country.
+	 *
+	 * The places go from the smallest to the largest. Each one is placed inside the
+	 * next with a message, so that languages can choose the separator and the order
+	 * (T411849).
+	 *
+	 * @param string[] $places Place names, from the smallest to the largest
+	 * @return string
+	 */
+	private function formatLocation( array $places ): string {
+		$location = array_shift( $places ) ?? '';
+		foreach ( $places as $outer ) {
+			$location = $this->msg( 'ipinfo-property-value-location-nested' )
+				->plaintextParams( $location, $outer )
+				->text();
+		}
+		return $location;
+	}
+
+	/**
 	 * Convert presented IP info data into a table row.
 	 *
 	 * @param array $presented The output of DefaultPresenter::present()
@@ -350,7 +370,6 @@ class SpecialIPInfo extends FormSpecialPage {
 	 * @return array Table row data
 	 */
 	private function buildTableRow( array $presented, string $ip ): array {
-		$commaMsg = $this->msg( 'comma-separator' )->text();
 		$geoIp2Data = $presented['data']['ipinfo-source-geoip2'] ?? [];
 
 		$locations = array_map(
@@ -398,7 +417,7 @@ class SpecialIPInfo extends FormSpecialPage {
 		$userCount = $presented['data']['ipinfo-source-ipoid']['numUsersOnThisIP'] ?? null;
 
 		return [
-			'location' => implode( $commaMsg, $locations ),
+			'location' => $this->formatLocation( $locations ),
 			'asn' => $geoIp2Data['asn'] ?? '',
 			'organization' => $geoIp2Data['organization'] ?? '',
 			'ipversion' => IPUtils::isIPv4( $ip )
