@@ -81,7 +81,6 @@
 	"ipinfo-widget-error-no-data": "No ghe xe dati par sto indiriso IP da $1.",
 	"ipinfo-widget-error-wrong-ip": "L’indiriso IP fornìo no’l corisponde a cueło de’l rejistro o de ła revixion.",
 	"ipinfo-widget-error-ip-no-contributions": "No se poł recuperar informasion IP par sto indiriso, parché no’l xe stà doparà par contribuir.",
-	"ipinfo-preference-enable": "Mostra el strumento Informasion IP inte ła pàjina Special:Contributions de chi che contribuisce sensa èsar rejistrà.",
 	"ipinfo-preference-use-agreement": "Aceto de doparar ste informasion par el me łavoro de controło dei canbi e de contrasto ai vandałismi",
 	"ipinfo-preference-agreement-error": "Bisogna ativar el strumento Informasion IP prima de asetar łe so condision de uxo.",
 	"ipinfo-infobox-use-terms": "El strumento Informasion IP el dòpara ła baxe de dati MaxMind par mostrar detaji cofà ła posision, el proxy e cuanti dispoxitivi che i condivide sto indiriso IP.",

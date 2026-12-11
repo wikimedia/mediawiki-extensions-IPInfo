@@ -74,7 +74,6 @@
 	"ipinfo-widget-error-no-data": "इस IP पते के बारे में $1 से कोई डेटा नहीं है।",
 	"ipinfo-widget-error-wrong-ip": "प्रदान किया गया IP पता लॉग या अवतरण से मेल नहीं खाया।",
 	"ipinfo-widget-error-ip-no-contributions": "इस पते के लिए IP जानकारी प्राप्त नहीं की जा सकी क्योंकि इससे कोई भी योगदान नहीं किया गया है।",
-	"ipinfo-preference-enable": "अपंजीकृत योगदानकर्ताओं के लिए Special:Contributions पर IP जानकारी उपकरण दिखाएँ।",
 	"ipinfo-preference-use-agreement": "मैं इस जानकारी का अपने परीक्षण के और बर्बरता-विरोधी कार्यों के लिए प्रयोग करने के लिए सहमत हूँ",
 	"ipinfo-preference-agreement-error": "इसके प्रयोग की शर्तों को स्वीकार करने से पहले आपको IP जानकारी उपकरण सक्षम करना होगा।",
 	"ipinfo-infobox-use-terms": "IP जानकारी उपकरण स्थान, प्रॉक्सी, और कितने डिवाइसों का समान IP है, यह जानकारी दिखाने के लिए MaxMind डेटाबेस का उपयोग करता है।",

@@ -80,7 +80,6 @@
 	"ipinfo-widget-error-no-data": "Non hai datos de $1 para este enderezo IP.",
 	"ipinfo-widget-error-wrong-ip": "O enderezo IP proporcionado non coincide co rexistro nin coa revisión.",
 	"ipinfo-widget-error-ip-no-contributions": "Non se pode recuperar a información deste enderezo IP porque non se fixeron contribucións desde el.",
-	"ipinfo-preference-enable": "Mostrar a ferramenta de información sobre enderezos IP na páxina Special:Contributions para os colaboradores non rexistrados.",
 	"ipinfo-preference-use-agreement": "Acepto usar esta información para o meu labor patrulleiro e contra o vandalismo",
 	"ipinfo-preference-agreement-error": "Debes activar a ferramenta de información sobre enderezos IP antes de aceptar as súas condicións de uso.",
 	"ipinfo-infobox-use-terms": "A ferramenta de información sobre enderezos IP usa a base de datos MaxMind para mostrar detalles como a localización, o proxy e cantos dispositivos comparten este enderezo IP.",

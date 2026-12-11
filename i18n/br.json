@@ -80,7 +80,6 @@
 	"ipinfo-widget-error-no-data": "N'eus roadennoù ebet evit ar chomlec'h IP-mañ adalek $1 .",
 	"ipinfo-widget-error-wrong-ip": "Ne glot ket ar chomlec'h IP roet gant ar marilh pe ar stumm.",
 	"ipinfo-widget-error-ip-no-contributions": "Ne c’heller ket kaout an titouroù evit an IP-mañ peogwir n’eo bet graet degasadenn ebet gantañ.",
-	"ipinfo-preference-enable": "Diskwel an benveg Titouroù IP e pajenn Special:Contributions evit an aozerien dienskriv.",
 	"ipinfo-preference-use-agreement": "Asantiñ a ran implijout an titouroù-mañ evit ma labour patrouilhañ hag enep-vandalerezh",
 	"ipinfo-preference-agreement-error": "Ret eo deoc'h gweredekaat ar benveg Titouroù IP a-raok asantiñ d'e dermenoù implij.",
 	"ipinfo-infobox-use-terms": "Ober a ra ar benveg Titouroù IP gant diaz roadennoù MaxMind evit diskouez munudoù evel al lec'h, ar proksi, ha pet arvidink a rann ar chomlec'h IP-mañ.",

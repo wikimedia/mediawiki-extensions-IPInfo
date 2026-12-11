@@ -80,7 +80,6 @@
 	"ipinfo-widget-error-no-data": "Ma jiro xog ku saabsan IP-kan oo ka timid $1.",
 	"ipinfo-widget-error-wrong-ip": "Cinwaanka IP-ga la bixiyay kuma uusan waafaqsanayn diiwaanka ama dib u eegista",
 	"ipinfo-widget-error-ip-no-contributions": "Macluumaadka IP-kan lama soo heli karo maadaama aan wax wax ku biirin ah laga samayn.",
-	"ipinfo-preference-enable": "Ku muuji aaladda macluumaadka IP-ga bogga Special:Contributions ee dadka aan diiwaangashanayn.",
 	"ipinfo-preference-use-agreement": "Waan oggolahay in aan u isticmaalo macluumaadkan shaqadayda kormeerka iyo ka hortagga kharibaada",
 	"ipinfo-preference-agreement-error": "Waa in aad hawlgelisaa aaladda IP Information ka hor inta aanad oggolaan shuruudaha isticmaalkeeda.",
 	"ipinfo-infobox-use-terms": "Aaladda IP Information waxay isticmaashaa xogta MaxMind si ay u muujiso faahfaahin sida goobta, proxy-ga, iyo inta aaladood ee wada isticmaalaya IP-kan.",

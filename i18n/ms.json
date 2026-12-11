@@ -84,7 +84,6 @@
 	"ipinfo-widget-error-no-data": "Tiada data untuk alamat IP ini daripada $1.",
 	"ipinfo-widget-error-wrong-ip": "Alamat IP yang diberikan tidak berpadanan dengan log atau semakan.",
 	"ipinfo-widget-error-ip-no-contributions": "Maklumat IP untuk alamat ini tidak boleh didapatkan semula kerana tiada sumbangan telah dibuat daripadanya.",
-	"ipinfo-preference-enable": "Tunjukkan alat Maklumat IP pada laman Khas:Sumbangan untuk penyumbang tidak berdaftar.",
 	"ipinfo-preference-use-agreement": "Saya bersetuju untuk menggunakan maklumat ini untuk kerja rondaan dan anti vandalisme",
 	"ipinfo-preference-agreement-error": "Anda mesti mendayakan alat Maklumat IP sebelum bersetuju dengan syarat penggunaannya.",
 	"ipinfo-infobox-use-terms": "Alat Maklumat IP menggunakan pangkalan data MaxMind untuk menunjukkan butiran seperti lokasi, proksi dan bilangan peranti yang berkongsi alamat IP ini.",

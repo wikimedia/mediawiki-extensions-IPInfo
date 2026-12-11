@@ -64,7 +64,6 @@
 	"ipinfo-widget-error-default": "As informações de IP não puderam ser recuperadas.",
 	"ipinfo-widget-error-no-data": "Não há dados para este endereço IP de $1.",
 	"ipinfo-widget-error-wrong-ip": "O endereço IP fornecido não corresponde ao registro ou revisão.",
-	"ipinfo-preference-enable": "Mostre a ferramenta de informações de IP na página Especial:Contribuições para endereços de IP.",
 	"ipinfo-preference-use-agreement": "Concordo em usar essas informações para meu trabalho de patrulhamento e antivandalismo.",
 	"ipinfo-preference-agreement-error": "Você deve habilitar a ferramenta de informações de IP antes de concordar com suas condições de uso.",
 	"ipinfo-infobox-submit-agreement": "Ativar a ferramenta de informações de IP",

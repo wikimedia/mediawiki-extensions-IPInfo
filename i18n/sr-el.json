@@ -73,7 +73,6 @@
 	"ipinfo-widget-error-no-data": "U izvoru $1 nema podataka za navedenu IP adresu.",
 	"ipinfo-widget-error-wrong-ip": "Navedena IP adresa se ne podudara s dnevničkom stavkom ili izmenom.",
 	"ipinfo-widget-error-ip-no-contributions": "Ne mogu da preuzmem podatke o navedenoj IP adresi jer ona nema izmena na ovom projektu.",
-	"ipinfo-preference-enable": "Prikaži IP info alatku na stranici doprinosa neregistrovanog urednika.",
 	"ipinfo-preference-use-agreement": "Podatke ću koristiti samo za potrebe patroliranja i antivandalizama",
 	"ipinfo-preference-agreement-error": "Morate prvo omogućiti IP info pre pristanka na uslove korišćenja.",
 	"ipinfo-infobox-use-terms": "IP info koristi bazu podataka MaxMind-a za prikaz informacija kao što su lokacija, proksi i koliko uređaja koristi ovu IP adresu.",
