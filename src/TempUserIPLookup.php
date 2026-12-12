@@ -210,7 +210,7 @@ class TempUserIPLookup {
 			->caller( __METHOD__ )
 			->fetchField();
 
-		return $ip !== null ? IPUtils::formatHex( $ip ) : null;
+		return is_string( $ip ) ? IPUtils::formatHex( $ip ) : null;
 	}
 
 	/**
@@ -249,7 +249,7 @@ class TempUserIPLookup {
 			->caller( __METHOD__ )
 			->fetchField();
 
-		return $ip !== null ? IPUtils::formatHex( $ip ) : null;
+		return is_string( $ip ) ? IPUtils::formatHex( $ip ) : null;
 	}
 
 	/**
