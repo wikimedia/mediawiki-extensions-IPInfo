@@ -7,7 +7,7 @@
 	},
 	"ipinfo-extensionname": "IP-инфо",
 	"ipinfo-desc": "Дава информации за IP-адреса",
-	"ipinfo-infobox-title": "Информации за IP-адреса",
+	"ipinfo-infobox-title": "Информации за IP-адреса за $1",
 	"ipinfo-infobox-temporary-account-help": "На оваа привремена сметка ѝ принадлежат повеќе IP-адреси. Гледате IP-информации за последно користената IP-адреса. [[Special:IPInfo/$1|Погледајте IP-информации за сите IP-адреси]].",
 	"ipinfo-property-label-location": "Местоположба",
 	"ipinfo-property-label-ipversion": "ВЕРЗИЈА",
