@@ -8,6 +8,7 @@
 	"ipinfo-infobox-title": "Macluumaadka IP ee $1",
 	"ipinfo-infobox-temporary-account-help": "Cinwaanno IP badan ayaa la xiriira akoonkan ku-meelgaarka ah. Waxaad hadda arkaysaa macluumaadka IP-ga ee cinwaanka IP-ga ugu dambeeyay ee la isticmaalay. [[Special:IPInfo/$1|Eeg macluumaadka IP-ga dhammaan cinwaannada IP-ga]].",
 	"ipinfo-property-label-location": "Goobta",
+	"ipinfo-property-value-location-nested": "$1{{int:comma-separator}}$2",
 	"ipinfo-property-label-ipversion": "Nooca",
 	"ipinfo-property-label-organization": "Ururka",
 	"ipinfo-property-label-connectiontype": "Habka isku xirka",
